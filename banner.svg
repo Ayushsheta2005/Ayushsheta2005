@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Ayush Sheta. I build software that keeps working when things go wrong.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-weight:700;fill:#fff}.t{font-weight:500}@media(prefers-reduced-motion:reduce){.b{display:none}}</style>
+<rect width="1200" height="300" fill="#1d4ed8"/>
+<path d="M940 58L1121 127" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M940 58L1052 239" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M940 58L828 239" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M940 58L759 127" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M1121 127L1052 239" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M1121 127L828 239" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M1121 127L759 127" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M1052 239L828 239" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M1052 239L759 127" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M828 239L759 127" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<circle class="b" r="5" fill="#fff"><animateMotion dur="2.4s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.45;1" keyPoints="0;1;1" path="M940 58L1121 127"/></circle>
+<circle class="b" r="5" fill="#fff"><animateMotion dur="2.4s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.45;1" keyPoints="0;1;1" path="M940 58L1052 239"/></circle>
+<circle class="b" r="5" fill="#fff"><animateMotion dur="2.4s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.45;1" keyPoints="0;1;1" path="M940 58L828 239"/></circle>
+<circle class="b" r="5" fill="#fff"><animateMotion dur="2.4s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.45;1" keyPoints="0;1;1" path="M940 58L759 127"/></circle>
+<g transform="translate(940 58)"><path d="M-38-20l8-7h76l-8 7z" fill="#ffc6b4"/><path d="M38-20l8-7v40l-8 7z" fill="#d9694c"/><path d="M-38-20h76v40h-76z" fill="#ffa288"/><circle cx="-27" cy="-9" r="4" fill="#10183f"/><path d="M-31 3h10v9h-10z" fill="#10183f"/><path d="M-18 3h10v9h-10z" fill="#10183f"/><path d="M-5 3h10v9h-10z" fill="#10183f"/><path d="M8 3h10v9h-10z" fill="#ffc6b4"/><path d="M21 3h10v9h-10z" fill="#ffc6b4"/></g>
+<g transform="translate(1121 127)"><path d="M-38-20l8-7h76l-8 7z" fill="#eaf0ff"/><path d="M38-20l8-7v40l-8 7z" fill="#a9bcf5"/><path d="M-38-20h76v40h-76z" fill="#fff"/><circle cx="-27" cy="-9" r="4" fill="#1d4ed8"/><path d="M-31 3h10v9h-10z" fill="#1d4ed8"/><path d="M-18 3h10v9h-10z" fill="#1d4ed8"/><path d="M-5 3h10v9h-10z" fill="#1d4ed8"/><path d="M8 3h10v9h-10z" fill="#dfe6fb"/><path d="M21 3h10v9h-10z" fill="#dfe6fb"/></g>
+<g transform="translate(1052 239)"><path d="M-38-20l8-7h76l-8 7z" fill="#eaf0ff"/><path d="M38-20l8-7v40l-8 7z" fill="#a9bcf5"/><path d="M-38-20h76v40h-76z" fill="#fff"/><circle cx="-27" cy="-9" r="4" fill="#1d4ed8"/><path d="M-31 3h10v9h-10z" fill="#1d4ed8"/><path d="M-18 3h10v9h-10z" fill="#1d4ed8"/><path d="M-5 3h10v9h-10z" fill="#1d4ed8"/><path d="M8 3h10v9h-10z" fill="#dfe6fb"/><path d="M21 3h10v9h-10z" fill="#dfe6fb"/></g>
+<g transform="translate(828 239)"><path d="M-38-20l8-7h76l-8 7z" fill="#eaf0ff"/><path d="M38-20l8-7v40l-8 7z" fill="#a9bcf5"/><path d="M-38-20h76v40h-76z" fill="#fff"/><circle cx="-27" cy="-9" r="4" fill="#1d4ed8"/><path d="M-31 3h10v9h-10z" fill="#1d4ed8"/><path d="M-18 3h10v9h-10z" fill="#1d4ed8"/><path d="M-5 3h10v9h-10z" fill="#1d4ed8"/><path d="M8 3h10v9h-10z" fill="#dfe6fb"/><path d="M21 3h10v9h-10z" fill="#dfe6fb"/></g>
+<g transform="translate(759 127)"><path d="M-38-20l8-7h76l-8 7z" fill="#eaf0ff"/><path d="M38-20l8-7v40l-8 7z" fill="#a9bcf5"/><path d="M-38-20h76v40h-76z" fill="#fff"/><circle cx="-27" cy="-9" r="4" fill="#1d4ed8"/><path d="M-31 3h10v9h-10z" fill="#1d4ed8"/><path d="M-18 3h10v9h-10z" fill="#1d4ed8"/><path d="M-5 3h10v9h-10z" fill="#1d4ed8"/><path d="M8 3h10v9h-10z" fill="#dfe6fb"/><path d="M21 3h10v9h-10z" fill="#dfe6fb"/></g>
+<text x="56" y="132" font-size="72" letter-spacing="-3">Ayush Sheta</text><text class="t" x="58" y="182" font-size="23">I build software that keeps working</text><text class="t" x="58" y="214" font-size="23">when things go wrong.</text></svg>

@@ -1,73 +1,30 @@
-# Hi there, I'm Ayush Sheta! 👋
-### Incoming Software Engineer | Systems, AI/ML & Coding Enthusiast
+<a href="https://ayushsheta2005.github.io"><img src="banner.svg" alt="Ayush Sheta. I build software that keeps working when things go wrong." width="100%"></a>
 
-<p align="left">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&width=435&lines=Competitive+Programmer;Building+Distributed+Systems;Quant+%26+Algorithmic+Trading;Machine+Learning+Researcher" alt="Typing SVG" />
-</p>
+I'm in my final year of Computer Science at IIIT Hyderabad, graduating in May 2027, and open to software engineering roles. I like backend and systems work: queues, storage, consensus, search, and low-latency C++.
 
----
+**[Website](https://ayushsheta2005.github.io)** · **[LinkedIn](https://www.linkedin.com/in/ayush-sheta-91602a286)** · **[Codeforces](https://codeforces.com/profile/Aura_Farmer)** · **[ayushmsheta@gmail.com](mailto:ayushmsheta@gmail.com)**
 
-### 🚀 About Me
-- 🎓 **Education:** Final Year B.Tech in Computer Science and Engineering at IIIT Hyderabad (Top 20% of batch, GPA: 8.85/10.0).
-- 💼 **Experience:** AI Summer Analyst at Wells Fargo (PPO offered) and former SDE Intern at Excelerate.
-- 🔭 **Focus Areas:** High-frequency trading simulations, distributed systems (Raft, GFS), and Machine Learning.
-- 🏆 **Achievements:** AIR 1216 in JEE Main, and Top 100 in Amazon ML Challenge.
-- 🌱 **Philosophy:** *"Building systems that scale, solving problems that matter."*
+### Systems
 
----
+| Project | What it is | Built with |
+|---|---|---|
+| **[tributary](https://github.com/Ayushsheta2005/tributary)** | Multi-tenant feedback pipeline: a Postgres queue with leases and fencing, ClickHouse analytics, and a fair scheduler for LLM calls. Under a noisy neighbour, other tenants' p99 wait stays near 0.25 s instead of reaching 115 s (simulated LLM). | Go, Postgres, ClickHouse |
+| **[gfs](https://github.com/Ayushsheta2005/gfs)** | Distributed file system after the Google File System paper, with leader election, leases, re-replication and Reed–Solomon coding. A deterministic simulator measures what failover can lose. Course project. | Python, gRPC |
+| **[dishcovery](https://github.com/Ayushsheta2005/dishcovery)** | Food search engine. The index core is written from scratch: compressed postings, skip lists, Roaring bitmaps and HNSW, with learned ranking on top. | C++20, Python |
+| **[marketsim](https://github.com/Ayushsheta2005/marketsim)** | Limit order book and matching engine with price-time priority and LOBSTER market-data replay. | C++20 |
+| **[raftkv](https://github.com/Ayushsheta2005/raftkv)** | Raft leader election and log replication with a key-value store on top. Course project on the dslabs framework. | C++ |
 
-### ⚡ Competitive Programming & Coding Profiles
-As a coding enthusiast, I actively participate in competitive programming and algorithmic problem-solving.
-<p align="left">
-  <a href="https://codeforces.com/profile/Ayushsheta" target="blank"><img src="https://img.shields.io/badge/Codeforces-Expert_(Max_1824)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  <a href="https://www.codechef.com/users/YOUR_CODECHEF_HANDLE" target="blank"><img src="https://img.shields.io/badge/CodeChef-4--Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
-  <a href="https://leetcode.com/YOUR_LEETCODE_HANDLE" target="blank"><img src="https://img.shields.io/badge/LeetCode-Problem_Solver-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-</p>
+### Machine learning research
 
----
+| Project | Question | Answer |
+|---|---|---|
+| **[saha-al-text-anonymization](https://github.com/Ayushsheta2005/saha-al-text-anonymization)** | Can a model hide personal details so well that another model can't recover them? With three classmates. | Not fully: about 29% came back, and the defense we tried garbled the text. |
+| **[arithmetic-length-generalization](https://github.com/Ayushsheta2005/arithmetic-length-generalization)** | Can a small transformer add numbers longer than it trained on? | One digit longer, then accuracy collapses. |
+| **[market-signal-eval](https://github.com/Ayushsheta2005/market-signal-eval)** | Can daily prices predict tomorrow's direction? | No model beat always guessing the majority class, over 63,461 predictions. |
 
-### 💻 Featured Projects & Research
-- 🔹 [**dishcovery**](https://github.com/Ayushsheta2005/dishcovery) – Multi-stage retrieval & ranking for geo-constrained food search using a custom C++ inverted index (PForDelta, Roaring), HNSW, H3, and LambdaMART.
-- 🔹 [**marketsim**](https://github.com/Ayushsheta2005/marketsim) – C++20 zero-copy ITCH 5.0 parser and limit order book processing 368M messages in 31.6s.
-- 🔹 [**raftkv**](https://github.com/Ayushsheta2005/raftkv) – C++ implementation of the Raft consensus algorithm from scratch with linearizable KV storage and live shard migration.
-- 🔹 [**saha-al-text-anonymization**](https://github.com/Ayushsheta2005/saha-al-text-anonymization) – A 120K-record text anonymization benchmark in Python, evaluating model inversion attacks and adversarial defenses.
-- 🔹 [**arithmetic-length-generalization**](https://github.com/Ayushsheta2005/arithmetic-length-generalization) – Research on Transformer extrapolation curves and carry-chain lengths for n-digit addition.
-- 🔹 [**market-signal-eval**](https://github.com/Ayushsheta2005/market-signal-eval) – Leakage-resistant backtesting pipeline with purged walk-forward CV, net-of-cost Sharpe, and Diebold-Mariano tests.
+### Also
 
----
-
-### 🛠️ Tech Stack & Skills
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,c,python,js,typescript,linux,docker,pytorch,scikitlearn,mongodb,nodejs,mysql,git&perline=13" />
-  </a>
-</p>
-
-*Core Areas: Data Structures & Algorithms, Distributed Systems, Operating Systems, Machine Learning, Limit Order Books, Lock-Free Structures*.
-
----
-
-### 📊 GitHub Coding Analytics
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ayushsheta2005&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushsheta2005&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-### 🐍 Contribution Activity
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayushsheta2005/Ayushsheta2005/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ayushsheta2005/Ayushsheta2005/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Ayushsheta2005/Ayushsheta2005/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>
-
----
-
-### 📫 Connect With Me
-<p align="left">
-  <a href="https://www.linkedin.com/in/ayush-sheta-91602a286" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ayush.sheta@students.iiit.ac.in" target="blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+- **Wells Fargo**, AI Summer Analyst, 2026: evaluation for an LLM code-analysis platform. Received a full-time offer.
+- **iREL Lab, IIIT Hyderabad**, undergraduate researcher: budget pacing and bidding in online ad auctions.
+- **Teaching assistant** for data structures, probability and discrete maths, over 1,000 students.
+- **Codeforces Expert**, 4★ on CodeChef, and top 100 of 100,000 in the Amazon ML Challenge 2026.
